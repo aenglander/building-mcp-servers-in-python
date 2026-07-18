@@ -1,4 +1,4 @@
-mcp
+mcp[cli]
 pydantic
 # Optional — only needed if you wire the server to an LLM client:
 openai
