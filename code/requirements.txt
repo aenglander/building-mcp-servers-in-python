@@ -1,0 +1,5 @@
+mcp
+pydantic
+# Optional — only needed if you wire the server to an LLM client:
+openai
+python-dotenv
